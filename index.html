@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopKart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h2>ShopKart</h2>
+
+<input type="text" id="search" placeholder="Search products...">
+
+<div class="cart-icon" onclick="openCart()">
+🛒 <span id="cart-count">0</span>
+</div>
+</header>
+
+
+<div class="filters">
+
+<select id="categoryFilter">
+<option value="all">All Categories</option>
+<option value="dress">Dresses</option>
+<option value="electronics">Electronics</option>
+<option value="beauty">Beauty</option>
+<option value="footwear">Footwear</option>
+<option value="jewellery">Jewellery</option>
+</select>
+
+<select id="genderFilter">
+<option value="all">All Gender</option>
+<option value="men">Men</option>
+<option value="women">Women</option>
+<option value="kids">Kids</option>
+<option value="unisex">Unisex</option>
+</select>
+
+<select id="sort">
+<option value="default">Sort</option>
+<option value="low">Price Low → High</option>
+<option value="high">Price High → Low</option>
+<option value="rating">Rating High → Low</option>
+</select>
+
+</div>
+
+
+<div class="products" id="productList"></div>
+
+
+<div id="cartPopup" class="cart-popup">
+<div class="cart-box">
+
+<h2>Your Cart</h2>
+
+<div id="cartItems"></div>
+
+<h3>Total ₹<span id="totalPrice">0</span></h3>
+
+<button onclick="closeCart()">Close</button>
+
+</div>
+</div>
+
+
+<div class="bottom-nav">
+<div>🏠<br>Home</div>
+<div>📂<br>Categories</div>
+<div>📦<br>Orders</div>
+<div onclick="openCart()">🛒<br>Cart</div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
